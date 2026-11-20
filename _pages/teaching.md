@@ -9,7 +9,7 @@ author_profile: true
 
 **Politics of Place**    
 *University of Pittsburgh*   
-(Scheduled Spring 2026)
+(Spring 2027)
 
 ## Teaching Assistance
 
