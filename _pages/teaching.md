@@ -7,23 +7,23 @@ author_profile: true
 
 ## Instructor of Record
 
-**Politics of Place**    
+**The Politics of Place**    
 *University of Pittsburgh*   
-(Spring 2027)
+Spring 2027
 
 ## Teaching Assistance
 
 **Introduction to American Politics**    
 *University of Pittsburgh*   
-(Fall 2024, Spring 2024, Spring 2025)
+Fall 2024, Spring 2024, Spring 2025
 
 **Contemporary African Politics**   
 *New York University*   
-(Fall 2020)
+Fall 2020
 
 **U.S. Foreign Policy**   
 *New York University*   
-(Spring 2021)
+Spring 2021
 
 
 
